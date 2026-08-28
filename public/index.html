@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HACKED</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: black;
+            overflow: hidden; /* Kaydırma çubuğunu gizle */
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            z-index: 10; /* Yazıların üstte kalmasını sağlar */
+        }
+
+        /* Ana Yazı */
+        .hacked-text {
+            color: red;
+            font-size: 80px;
+            font-weight: bold;
+            text-shadow: 0 0 20px red;
+            margin-bottom: 20px;
+        }
+
+        /* Zwox Yazısı */
+        .zwox-text {
+            color: red;
+            font-size: 40px;
+            font-weight: bold;
+            margin-top: -10px;
+        }
+
+        /* Hamster Resmi */
+        .hamster-img {
+            width: 300px; /* PNG boyutunu ayarla */
+            height: auto;
+            display: block;
+            margin: 20px auto 0 auto;
+            z-index: 5; 
+        }
+
+        /* Dans Animasyonu */
+        @keyframes dance {
+            0% { transform: rotate(0deg) translateY(0); }
+            25% { transform: rotate(-10deg) translateY(-10px); }
+            50% { transform: rotate(10deg) translateY(0); }
+            75% { transform: rotate(-10deg) translateY(10px); }
+            100% { transform: rotate(0deg) translateY(0); }
+        }
+
+        .dancing {
+            animation: dance 0.5s infinite;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Müzik -->
+    <audio id="bg-music" loop autoplay>
+        <source src="/song" type="audio/mpeg">
+        Tarayıcınız audio etiketini desteklemiyor.
+    </audio>
+
+    <div class="container">
+        <!-- Ana Yazı -->
+        <h1 class="hacked-text">You Have Been Hacked!</h1>
+        
+        <!-- Altındaki Zwox Yazısı -->
+        <h2 class="zwox-text">zwox</h2>
+
+        <!-- Dans Eden Hamster (PNG) -->
+        <img src="hamster.png" alt="Hamster" class="hamster-img dancing">
+    </div>
+
+    <script>
+        // Şarkıyı yüksek sesle çalmak için otomatik kod
+        window.addEventListener('load', function() {
+            var audio = document.getElementById('bg-music');
+            audio.volume = 1.0; // Ses seviyesini maksimuma çıkar
+            audio.play().catch(function(error) {
+                // Tarayıcı otomatik oynatmayı engellerse, kullanıcı tıklayınca çalıştır
+                document.body.addEventListener('click', function() {
+                    audio.play();
+                });
+            });
+        });
+    </script>
+</body>
+</html>
